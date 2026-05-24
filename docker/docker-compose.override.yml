@@ -1,0 +1,9 @@
+services:
+  openclaw-gateway:
+    volumes:
+      - /srv/openclaw/ssh:/home/node/.ssh:ro
+
+  openclaw-cli:
+    volumes:
+      - /srv/openclaw/ssh:/home/node/.ssh:ro
+

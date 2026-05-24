@@ -1,0 +1,13 @@
+.env
+*.key
+*_ed25519
+*_rsa
+secrets/
+config/
+auth-secrets/
+*.bak
+*.sqlite
+*.sqlite-*
+running-config*
+*.log
+
